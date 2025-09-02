@@ -1,1 +1,1 @@
-# Pediatric-Pneumonia-Chest-X-ray--Classification
+# Pediatric-Pneumonia-Chest-X-ray-Classification
